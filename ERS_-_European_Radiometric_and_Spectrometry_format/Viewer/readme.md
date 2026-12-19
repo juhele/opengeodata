@@ -1,22 +1,10 @@
-# CzechRad Simple Viewer #
-
-Použití aplikace CzechRad Simple Viewer není v rozporu s podmínkami zápůjčky přístrojů CzechRad od SÚRO v.v.i, protože soubory nejsou sdíleny online, k jejich zobrazení dochází pouze lokálně na počítači uživatele.
-
-<img src="czechrad_simple_viewer.jpg" alt="CzechRad Simple Viewer">
-
-**Download:** [czechrad_simple_viewer.zip, 18.3 KiB](https://github.com/juhele/CzechRad/blob/main/Simple_Viewer/czechrad_simple_viewer.zip)
-
-**Česky**: CzechRad Simple Viewer je lehká přenosná webová aplikace bez nutnosti instalace, určená pro rychlé lokální prohlížení záznamů radiačních měření (*.LOG) z přístrojů CzechRad a Safecast bGeigie na Windows i Linuxu.
-
-**English**: CzechRad Simple Viewer is a lightweight, zero-install portable web application designed for quick local inspection of radiation measurement logs (*.LOG) recorded by CzechRad and Safecast bGeigie devices on Windows and Linux.
-
 # ERS 2.0 Radiometric & Spectrometry Player
 
 A lightweight, client-side web viewer and timeline player for **ERS 2.0** (*European Radiometric and Spectrometry format*, PSI Report No. 18-04) airborne and mobile gamma-spectrometry datasets.
 
 No build step or backend required — open it directly in a browser or serve it as static files, and load any `.ers` file via the file picker or drag-and-drop.
 
-<img src="czechrad_simple_viewer.jpg" alt="CzechRad Simple Viewer">
+<img src="ERS_player.jpg" alt="ERS 2.0 Radiometric & Spectrometry Player">
 
 ## Features
 
